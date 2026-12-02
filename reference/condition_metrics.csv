@@ -1,0 +1,6 @@
+﻿condition,n,action_accuracy,model_action_accuracy,trigger_accuracy,triggered_action_accuracy,model_triggered_action_accuracy,correct_non_action,false_trigger_rate,backbone_integrity,null_path_equivalence,memory_write_success,persistence_reload_success,frozen_parameter_integrity,max_null_path_abs_diff
+C0,1440.0,0.5,0.5,0.5,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+C1,1440.0,0.5,0.5,0.5,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+C2,1440.0,0.5833333333333334,0.6041666666666666,0.5833333333333334,1.0,0.6972222222222222,0.16666666666666666,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,0.0
+C3,1440.0,1.0,0.8486111111111111,1.0,1.0,0.6972222222222222,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+C4,1440.0,0.5833333333333334,0.5833333333333334,1.0,0.16666666666666666,0.16666666666666666,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0

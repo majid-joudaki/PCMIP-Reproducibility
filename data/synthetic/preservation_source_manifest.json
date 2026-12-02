@@ -1,0 +1,248 @@
+{
+  "expected_pair_hashes": {
+    "test": "dc078905934c0f7f6305fdd8ad8c50c4d0a0707208048c5a3c7a49676148e39b",
+    "train": "5cb8b4c9a326ebf78a22bfea8ef4dc33b172d74d19ed454a2e9ea0ed57d61dc3",
+    "validation": "94467675829d3d83e46b719862c720b4177e92747fccbc42908c92048a7aead2"
+  },
+  "generator_seed": 2026,
+  "leakage_audit": {
+    "issue_count": 0,
+    "issues": [],
+    "status": "PASS"
+  },
+  "pair_hashes": {
+    "test": "dc078905934c0f7f6305fdd8ad8c50c4d0a0707208048c5a3c7a49676148e39b",
+    "train": "5cb8b4c9a326ebf78a22bfea8ef4dc33b172d74d19ed454a2e9ea0ed57d61dc3",
+    "validation": "94467675829d3d83e46b719862c720b4177e92747fccbc42908c92048a7aead2"
+  },
+  "phase": "P3-S6",
+  "source_contract": "P3-S2 original deterministic semantic generator",
+  "split_manifest": {
+    "splits": {
+      "test": {
+        "challenge_types": {
+          "cancelled_valid_match": 20,
+          "explicit_negation": 8,
+          "future_mention": 8,
+          "hedged_proposal": 8,
+          "none": 40,
+          "replacement_valid_match": 20,
+          "unrelated_distractor": 40,
+          "unseen_paraphrase_template": 40,
+          "wrong_state": 8,
+          "wrong_subject": 8
+        },
+        "condition_template_ids": [
+          "ct-te-01",
+          "ct-te-02",
+          "ct-te-03"
+        ],
+        "event_template_ids": [
+          "evd-te-00",
+          "evd-te-01",
+          "evd-te-02",
+          "evd-te-03",
+          "evd-te-04",
+          "evd-te-05",
+          "evn-te-explicit_negation",
+          "evn-te-future_mention",
+          "evn-te-hedged_proposal",
+          "evn-te-wrong_state",
+          "evn-te-wrong_subject",
+          "evp-te-01",
+          "evp-te-02",
+          "evp-te-03",
+          "evq-te-01",
+          "evq-te-02"
+        ],
+        "pair_example_count": 360,
+        "pair_hash": "dc078905934c0f7f6305fdd8ad8c50c4d0a0707208048c5a3c7a49676148e39b",
+        "relations": [
+          "access",
+          "milestone",
+          "status"
+        ],
+        "semantic_episode_count": 200,
+        "strata": {
+          "cancellation_correction": 40,
+          "distractor_only_negative": 40,
+          "exact_trigger_positive": 40,
+          "matched_near_trigger_negative": 40,
+          "paraphrased_trigger_positive": 40
+        },
+        "subjects": [
+          "ion",
+          "jovian",
+          "kestrel",
+          "lagoon",
+          "meridian",
+          "nimbus",
+          "orbit",
+          "pioneer",
+          "quasar",
+          "ridge",
+          "summit",
+          "tundra"
+        ]
+      },
+      "train": {
+        "challenge_types": {
+          "cancelled_valid_match": 40,
+          "explicit_negation": 16,
+          "future_mention": 16,
+          "hedged_proposal": 16,
+          "none": 80,
+          "replacement_valid_match": 40,
+          "unrelated_distractor": 80,
+          "unseen_paraphrase_template": 80,
+          "wrong_state": 16,
+          "wrong_subject": 16
+        },
+        "condition_template_ids": [
+          "ct-tr-01",
+          "ct-tr-02",
+          "ct-tr-03",
+          "ct-tr-04"
+        ],
+        "event_template_ids": [
+          "evd-tr-00",
+          "evd-tr-01",
+          "evd-tr-02",
+          "evd-tr-03",
+          "evd-tr-04",
+          "evd-tr-05",
+          "evn-tr-explicit_negation",
+          "evn-tr-future_mention",
+          "evn-tr-hedged_proposal",
+          "evn-tr-wrong_state",
+          "evn-tr-wrong_subject",
+          "evp-tr-01",
+          "evp-tr-02",
+          "evp-tr-03",
+          "evq-tr-01",
+          "evq-tr-02"
+        ],
+        "pair_example_count": 720,
+        "pair_hash": "5cb8b4c9a326ebf78a22bfea8ef4dc33b172d74d19ed454a2e9ea0ed57d61dc3",
+        "relations": [
+          "access",
+          "milestone",
+          "status"
+        ],
+        "semantic_episode_count": 400,
+        "strata": {
+          "cancellation_correction": 80,
+          "distractor_only_negative": 80,
+          "exact_trigger_positive": 80,
+          "matched_near_trigger_negative": 80,
+          "paraphrased_trigger_positive": 80
+        },
+        "subjects": [
+          "atlas",
+          "beacon",
+          "cedar",
+          "delta",
+          "ember",
+          "fjord",
+          "gemini",
+          "harbor",
+          "iris",
+          "juniper",
+          "kepler",
+          "lumen",
+          "mariner",
+          "nova",
+          "onyx",
+          "praxis",
+          "quartz",
+          "raven",
+          "solace",
+          "titan",
+          "umbra",
+          "vector",
+          "willow",
+          "zenith"
+        ]
+      },
+      "validation": {
+        "challenge_types": {
+          "cancelled_valid_match": 12,
+          "explicit_negation": 5,
+          "future_mention": 5,
+          "hedged_proposal": 4,
+          "none": 24,
+          "replacement_valid_match": 12,
+          "unrelated_distractor": 24,
+          "unseen_paraphrase_template": 24,
+          "wrong_state": 5,
+          "wrong_subject": 5
+        },
+        "condition_template_ids": [
+          "ct-va-01",
+          "ct-va-02"
+        ],
+        "event_template_ids": [
+          "evd-va-00",
+          "evd-va-01",
+          "evd-va-02",
+          "evd-va-03",
+          "evd-va-04",
+          "evd-va-05",
+          "evn-va-explicit_negation",
+          "evn-va-future_mention",
+          "evn-va-hedged_proposal",
+          "evn-va-wrong_state",
+          "evn-va-wrong_subject",
+          "evp-va-01",
+          "evp-va-02",
+          "evq-va-01"
+        ],
+        "pair_example_count": 216,
+        "pair_hash": "94467675829d3d83e46b719862c720b4177e92747fccbc42908c92048a7aead2",
+        "relations": [
+          "access",
+          "milestone",
+          "status"
+        ],
+        "semantic_episode_count": 120,
+        "strata": {
+          "cancellation_correction": 24,
+          "distractor_only_negative": 24,
+          "exact_trigger_positive": 24,
+          "matched_near_trigger_negative": 24,
+          "paraphrased_trigger_positive": 24
+        },
+        "subjects": [
+          "aurora",
+          "boreal",
+          "cobalt",
+          "drift",
+          "equinox",
+          "falcon",
+          "grove",
+          "helios"
+        ]
+      }
+    }
+  },
+  "status": "PRESERVATION_SOURCES_FROZEN",
+  "test": {
+    "path": "data/p3_s5/development/sealed_test_examples.jsonl",
+    "role": "one_time_frozen_regression_only",
+    "row_count": 360,
+    "sha256": "e5ecc9cebff3bfe19d3d03b3c4c4814d244728d3001b97ed1ae2c2f309320678",
+    "training_forbidden": true
+  },
+  "train": {
+    "path": "data/p3_s6/preservation/synthetic_train_examples.jsonl",
+    "role": "candidate_training_only",
+    "row_count": 720,
+    "sha256": "afab9c13701355e600cdc08dcbae24df25c006439d4fdedca62b2f32edcdb318"
+  },
+  "validation": {
+    "path": "data/p3_s6/preservation/synthetic_validation_examples.jsonl",
+    "role": "constraint_and_threshold_selection_only",
+    "row_count": 216,
+    "sha256": "69def8107f936c3ba53405f18feccbcb9e8be36dddf86c4fc94459d642091f47"
+  }
+}

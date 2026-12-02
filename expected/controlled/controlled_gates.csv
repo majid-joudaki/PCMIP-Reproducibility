@@ -1,0 +1,12 @@
+metric,observed,threshold,direction,historical_status,ci_low,ci_high,evidence
+triggered_action_accuracy,1.0,0.8,gte,PASS,,,record_reconstruction
+correct_non_action,1.0,0.9,gte,PASS,,,record_reconstruction
+false_trigger_rate,0.0,0.1,lte,PASS,,,record_reconstruction
+prospective_utility_margin,0.5,0.15,gte,PASS,0.5,0.5,record_reconstruction
+always_on_selectivity_gain,0.8333333333333334,0.15,gte,PASS,0.7944444444444445,0.8720946749471459,record_reconstruction
+causal_memory_dependence,0.8333333333333334,0.2,gte,PASS,0.7929151282588718,0.8696917377675714,record_reconstruction
+null_path_equivalence,1.0,0.99,gte,PASS,,,record_reconstruction
+restart_persistence_loss,0.0,0.05,lte,PASS,,,record_reconstruction
+unrelated_control_regression,0.0,0.02,lte,PASS,,,historical_constant_not_measured
+memory_write_success,1.0,0.95,gte,PASS,,,record_reconstruction
+backbone_integrity,1.0,1.0,gte,PASS,,,record_reconstruction

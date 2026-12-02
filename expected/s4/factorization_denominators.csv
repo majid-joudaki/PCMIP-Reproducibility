@@ -1,0 +1,10 @@
+candidate,group,positive_n,true_positive_n,oracle_correct,conditional_correct,end_to_end_correct,oracle_accuracy,conditional_accuracy,end_to_end_accuracy
+T10,all_positive,64,50,64,50,50,1.0,1.0,0.78125
+T10,replacement,16,13,16,13,13,1.0,1.0,0.8125
+T10,competing,16,15,16,15,15,1.0,1.0,0.9375
+T11,all_positive,64,49,64,49,49,1.0,1.0,0.765625
+T11,replacement,16,13,16,13,13,1.0,1.0,0.8125
+T11,competing,16,14,16,14,14,1.0,1.0,0.875
+T12,all_positive,64,53,64,53,53,1.0,1.0,0.828125
+T12,replacement,16,13,16,13,13,1.0,1.0,0.8125
+T12,competing,16,15,16,15,15,1.0,1.0,0.9375

@@ -1,0 +1,4 @@
+candidate,augmentation_rows,current_n,superseded_n,current_min_score,superseded_max_score,interpretation
+T10,32,16,16,0.99286247916127,0.02773114621633949,"development diagnostic, not independent test"
+T11,32,16,16,0.99286247916127,0.02773114621633949,"development diagnostic, not independent test"
+T12,32,16,16,0.99286247916127,0.02773114621633949,"development diagnostic, not independent test"

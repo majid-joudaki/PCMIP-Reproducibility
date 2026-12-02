@@ -1,0 +1,7 @@
+model,metric,estimate,low,high,n_cases
+Qwen/Qwen2.5-1.5B-Instruct,direct_C3_minus_C1,-0.0078125,-0.0703125,0.0546875,128
+Qwen/Qwen2.5-1.5B-Instruct,casewise_utility,-0.1484375,-0.21875,-0.078125,128
+Qwen/Qwen2.5-1.5B-Instruct,restart_minus_same_C3,0.0,0.0,0.0,128
+HuggingFaceTB/SmolLM2-1.7B-Instruct,direct_C3_minus_C1,-0.0078125,-0.0703125,0.0546875,128
+HuggingFaceTB/SmolLM2-1.7B-Instruct,casewise_utility,-0.1484375,-0.21875,-0.078125,128
+HuggingFaceTB/SmolLM2-1.7B-Instruct,restart_minus_same_C3,0.0,0.0,0.0,128

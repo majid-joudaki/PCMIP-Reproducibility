@@ -1,0 +1,196 @@
+{
+  "nested": {
+    "T4": {
+      "original": {
+        "tp": 53,
+        "tn": 57,
+        "fp": 7,
+        "fn": 11,
+        "ba": 0.859375
+      },
+      "corrected": {
+        "tp": 53,
+        "tn": 57,
+        "fp": 7,
+        "fn": 11,
+        "ba": 0.859375
+      },
+      "changed": 0
+    },
+    "T5": {
+      "original": {
+        "tp": 56,
+        "tn": 56,
+        "fp": 8,
+        "fn": 8,
+        "ba": 0.875
+      },
+      "corrected": {
+        "tp": 53,
+        "tn": 56,
+        "fp": 8,
+        "fn": 11,
+        "ba": 0.8515625
+      },
+      "changed": 5
+    },
+    "T6": {
+      "original": {
+        "tp": 55,
+        "tn": 56,
+        "fp": 8,
+        "fn": 9,
+        "ba": 0.8671875
+      },
+      "corrected": {
+        "tp": 53,
+        "tn": 55,
+        "fp": 9,
+        "fn": 11,
+        "ba": 0.84375
+      },
+      "changed": 5
+    }
+  },
+  "p5": {
+    "T2": {
+      "fold_specific": {
+        "tp": 49,
+        "tn": 35,
+        "fp": 29,
+        "fn": 15,
+        "ba": 0.65625
+      },
+      "shared_threshold": 0.6,
+      "shared_diagnostic": {
+        "tp": 49,
+        "tn": 37,
+        "fp": 27,
+        "fn": 15,
+        "ba": 0.671875
+      },
+      "changed": 10
+    },
+    "T3": {
+      "fold_specific": {
+        "tp": 48,
+        "tn": 59,
+        "fp": 5,
+        "fn": 16,
+        "ba": 0.8359375
+      },
+      "shared_threshold": 0.8,
+      "shared_diagnostic": {
+        "tp": 51,
+        "tn": 59,
+        "fp": 5,
+        "fn": 13,
+        "ba": 0.859375
+      },
+      "changed": 5
+    }
+  },
+  "factorization": {
+    "T10": {
+      "trigger": {
+        "tp": 50,
+        "tn": 57,
+        "fp": 7,
+        "fn": 14,
+        "ba": 0.8359375
+      },
+      "groups": {
+        "positive": {
+          "positive_n": 64,
+          "true_positive_n": 50,
+          "oracle_correct": 64,
+          "conditional_correct": 50,
+          "end_to_end_correct": 50
+        },
+        "replacement": {
+          "positive_n": 16,
+          "true_positive_n": 13,
+          "oracle_correct": 16,
+          "conditional_correct": 13,
+          "end_to_end_correct": 13
+        },
+        "competing": {
+          "positive_n": 16,
+          "true_positive_n": 15,
+          "oracle_correct": 16,
+          "conditional_correct": 15,
+          "end_to_end_correct": 15
+        }
+      }
+    },
+    "T11": {
+      "trigger": {
+        "tp": 49,
+        "tn": 54,
+        "fp": 10,
+        "fn": 15,
+        "ba": 0.8046875
+      },
+      "groups": {
+        "positive": {
+          "positive_n": 64,
+          "true_positive_n": 49,
+          "oracle_correct": 64,
+          "conditional_correct": 49,
+          "end_to_end_correct": 49
+        },
+        "replacement": {
+          "positive_n": 16,
+          "true_positive_n": 13,
+          "oracle_correct": 16,
+          "conditional_correct": 13,
+          "end_to_end_correct": 13
+        },
+        "competing": {
+          "positive_n": 16,
+          "true_positive_n": 14,
+          "oracle_correct": 16,
+          "conditional_correct": 14,
+          "end_to_end_correct": 14
+        }
+      }
+    },
+    "T12": {
+      "trigger": {
+        "tp": 53,
+        "tn": 55,
+        "fp": 9,
+        "fn": 11,
+        "ba": 0.84375
+      },
+      "groups": {
+        "positive": {
+          "positive_n": 64,
+          "true_positive_n": 53,
+          "oracle_correct": 64,
+          "conditional_correct": 53,
+          "end_to_end_correct": 53
+        },
+        "replacement": {
+          "positive_n": 16,
+          "true_positive_n": 13,
+          "oracle_correct": 16,
+          "conditional_correct": 13,
+          "end_to_end_correct": 13
+        },
+        "competing": {
+          "positive_n": 16,
+          "true_positive_n": 15,
+          "oracle_correct": 16,
+          "conditional_correct": 15,
+          "end_to_end_correct": 15
+        }
+      }
+    }
+  },
+  "current_state_structural_check": {
+    "matches": 64,
+    "positive_cases": 64,
+    "resolver_negative_cases": 0
+  }
+}

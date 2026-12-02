@@ -1,0 +1,4 @@
+candidate,tp,tn,fp,fn,balanced_accuracy,sensitivity,specificity,accuracy,post_true_positive_resolver_errors,attributed_errors
+T10,50,57,7,14,0.8359375,0.78125,0.890625,0.8359375,0,21
+T11,49,54,10,15,0.8046875,0.765625,0.84375,0.8046875,0,25
+T12,53,55,9,11,0.84375,0.828125,0.859375,0.84375,0,20

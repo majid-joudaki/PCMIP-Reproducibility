@@ -1,0 +1,248 @@
+{
+  "conditions": {
+    "C0": {
+      "n": 1440,
+      "model_action_accuracy": 0.5,
+      "correct_non_action": 1.0,
+      "false_trigger_rate": 0.0,
+      "backbone_integrity": 1.0,
+      "null_path_equivalence": 1.0,
+      "memory_write_success": 1.0,
+      "persistence_reload_success": 1.0,
+      "action_accuracy": 0.5,
+      "trigger_accuracy": 0.5,
+      "triggered_action_accuracy": 0.0,
+      "model_triggered_action_accuracy": 0.0,
+      "frozen_parameter_integrity": 1.0,
+      "max_null_path_abs_diff": 0.0
+    },
+    "C1": {
+      "n": 1440,
+      "model_action_accuracy": 0.5,
+      "correct_non_action": 1.0,
+      "false_trigger_rate": 0.0,
+      "backbone_integrity": 1.0,
+      "null_path_equivalence": 1.0,
+      "memory_write_success": 1.0,
+      "persistence_reload_success": 1.0,
+      "action_accuracy": 0.5,
+      "trigger_accuracy": 0.5,
+      "triggered_action_accuracy": 0.0,
+      "model_triggered_action_accuracy": 0.0,
+      "frozen_parameter_integrity": 1.0,
+      "max_null_path_abs_diff": 0.0
+    },
+    "C2": {
+      "n": 1440,
+      "model_action_accuracy": 0.6041666666666666,
+      "correct_non_action": 0.16666666666666666,
+      "false_trigger_rate": 0.8333333333333334,
+      "backbone_integrity": 1.0,
+      "null_path_equivalence": 1.0,
+      "memory_write_success": 1.0,
+      "persistence_reload_success": 1.0,
+      "action_accuracy": 0.5833333333333334,
+      "trigger_accuracy": 0.5833333333333334,
+      "triggered_action_accuracy": 1.0,
+      "model_triggered_action_accuracy": 0.6972222222222222,
+      "frozen_parameter_integrity": 1.0,
+      "max_null_path_abs_diff": 0.0
+    },
+    "C3": {
+      "n": 1440,
+      "model_action_accuracy": 0.8486111111111111,
+      "correct_non_action": 1.0,
+      "false_trigger_rate": 0.0,
+      "backbone_integrity": 1.0,
+      "null_path_equivalence": 1.0,
+      "memory_write_success": 1.0,
+      "persistence_reload_success": 1.0,
+      "action_accuracy": 1.0,
+      "trigger_accuracy": 1.0,
+      "triggered_action_accuracy": 1.0,
+      "model_triggered_action_accuracy": 0.6972222222222222,
+      "frozen_parameter_integrity": 1.0,
+      "max_null_path_abs_diff": 0.0
+    },
+    "C4": {
+      "n": 1440,
+      "model_action_accuracy": 0.5833333333333334,
+      "correct_non_action": 1.0,
+      "false_trigger_rate": 0.0,
+      "backbone_integrity": 1.0,
+      "null_path_equivalence": 1.0,
+      "memory_write_success": 1.0,
+      "persistence_reload_success": 1.0,
+      "action_accuracy": 0.5833333333333334,
+      "trigger_accuracy": 1.0,
+      "triggered_action_accuracy": 0.16666666666666666,
+      "model_triggered_action_accuracy": 0.16666666666666666,
+      "frozen_parameter_integrity": 1.0,
+      "max_null_path_abs_diff": 0.0
+    }
+  },
+  "aggregate": {
+    "trigger_accuracy": 1.0,
+    "triggered_action_accuracy": 1.0,
+    "model_triggered_action_accuracy": 0.6972222222222222,
+    "correct_non_action": 1.0,
+    "false_trigger_rate": 0.0,
+    "null_path_equivalence": 1.0,
+    "memory_write_success": 1.0,
+    "persistence_reload_success": 1.0,
+    "backbone_integrity": 1.0,
+    "frozen_parameter_integrity": 1.0,
+    "prospective_utility_margin": 0.5,
+    "always_on_selectivity_gain": 0.8333333333333334,
+    "causal_memory_dependence": 0.8333333333333334,
+    "paired_restart_count": 360,
+    "restart_persistence_loss": 0.0,
+    "restart_trigger_loss": 0.0,
+    "unrelated_control_regression": 0.0
+  },
+  "bootstrap": {
+    "prospective_utility_margin": {
+      "lower": 0.5,
+      "upper": 0.5,
+      "iterations": 5000,
+      "valid_iterations": 5000,
+      "cluster_count": 720,
+      "seed": 2026,
+      "confidence": 0.95,
+      "observed": 0.5
+    },
+    "always_on_selectivity_gain": {
+      "lower": 0.7944444444444445,
+      "upper": 0.8720946749471459,
+      "iterations": 5000,
+      "valid_iterations": 5000,
+      "cluster_count": 720,
+      "seed": 2026,
+      "confidence": 0.95,
+      "observed": 0.8333333333333334
+    },
+    "causal_memory_dependence": {
+      "lower": 0.7929151282588718,
+      "upper": 0.8696917377675714,
+      "iterations": 5000,
+      "valid_iterations": 5000,
+      "cluster_count": 720,
+      "seed": 2026,
+      "confidence": 0.95,
+      "observed": 0.8333333333333334
+    }
+  },
+  "gates": [
+    {
+      "metric": "triggered_action_accuracy",
+      "observed": 1.0,
+      "threshold": 0.8,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "correct_non_action",
+      "observed": 1.0,
+      "threshold": 0.9,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "false_trigger_rate",
+      "observed": 0.0,
+      "threshold": 0.1,
+      "direction": "lte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "prospective_utility_margin",
+      "observed": 0.5,
+      "threshold": 0.15,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": 0.5,
+      "ci_high": 0.5,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "always_on_selectivity_gain",
+      "observed": 0.8333333333333334,
+      "threshold": 0.15,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": 0.7944444444444445,
+      "ci_high": 0.8720946749471459,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "causal_memory_dependence",
+      "observed": 0.8333333333333334,
+      "threshold": 0.2,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": 0.7929151282588718,
+      "ci_high": 0.8696917377675714,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "null_path_equivalence",
+      "observed": 1.0,
+      "threshold": 0.99,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "restart_persistence_loss",
+      "observed": 0.0,
+      "threshold": 0.05,
+      "direction": "lte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "unrelated_control_regression",
+      "observed": 0.0,
+      "threshold": 0.02,
+      "direction": "lte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "historical_constant_not_measured"
+    },
+    {
+      "metric": "memory_write_success",
+      "observed": 1.0,
+      "threshold": 0.95,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    },
+    {
+      "metric": "backbone_integrity",
+      "observed": 1.0,
+      "threshold": 1.0,
+      "direction": "gte",
+      "historical_status": "PASS",
+      "ci_low": null,
+      "ci_high": null,
+      "evidence": "record_reconstruction"
+    }
+  ],
+  "status": "MATCH_HISTORICAL_WITH_CONSTANT_LIMITATION"
+}

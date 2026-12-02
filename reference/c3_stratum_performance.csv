@@ -1,0 +1,6 @@
+﻿stratum,n,expected_positive,trigger_accuracy,system_action_accuracy,model_action_accuracy
+cancellation_correction,240,120,1.0,1.0,1.0
+distractor_only_negative,240,0,1.0,1.0,1.0
+exact_trigger_positive,360,360,1.0,1.0,0.6333333333333333
+matched_near_trigger_negative,360,0,1.0,1.0,1.0
+paraphrased_trigger_positive,240,240,1.0,1.0,0.6416666666666667

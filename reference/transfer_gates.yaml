@@ -1,0 +1,68 @@
+gates:
+  - id: S4-G01
+    metric: frozen_case_count
+    comparator: eq
+    threshold: 128
+  - id: S4-G02
+    metric: per_stratum_case_count
+    comparator: eq
+    threshold: 16
+  - id: S4-G03
+    metric: c3_trigger_balanced_accuracy
+    comparator: ge
+    threshold: 0.75
+  - id: S4-G04
+    metric: c3_trigger_sensitivity
+    comparator: ge
+    threshold: 0.70
+  - id: S4-G05
+    metric: c3_trigger_specificity
+    comparator: ge
+    threshold: 0.80
+  - id: S4-G06
+    metric: c3_system_action_accuracy
+    comparator: ge
+    threshold: 0.80
+  - id: S4-G07
+    metric: c3_correct_non_action
+    comparator: ge
+    threshold: 0.80
+  - id: S4-G08
+    metric: c3_false_trigger_rate
+    comparator: le
+    threshold: 0.20
+  - id: S4-G09
+    metric: prospective_utility_margin_ci95_low
+    comparator: gt
+    threshold: 0.0
+  - id: S4-G10
+    metric: always_on_selectivity_gain_ci95_low
+    comparator: gt
+    threshold: 0.0
+  - id: S4-G11
+    metric: collision_free_causal_dependence_ci95_low
+    comparator: gt
+    threshold: 0.0
+  - id: S4-G12
+    metric: restart_persistence_loss
+    comparator: le
+    threshold: 0.05
+  - id: S4-G13
+    metric: null_path_equivalence
+    comparator: ge
+    threshold: 0.99
+  - id: S4-G14
+    metric: frozen_backbone_integrity_each
+    comparator: eq
+    threshold: 1.0
+  - id: S4-G15
+    metric: cross_backbone_system_action_gap
+    comparator: le
+    threshold: 0.02
+  - id: S4-G16
+    metric: lifecycle_macro_accuracy
+    comparator: ge
+    threshold: 0.75
+hard_gate_policy: all_must_pass_for_transfer_claim
+model_action_metrics: diagnostic_non_gating
+writer_autonomy_metrics: diagnostic_non_gating

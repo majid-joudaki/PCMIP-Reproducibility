@@ -1,0 +1,3 @@
+﻿boundary,n,trigger_accuracy,system_action_accuracy,model_triggered_action_accuracy,persistence_reload_success
+process_restart,720,1.0,1.0,0.6972222222222222,1.0
+same_process,720,1.0,1.0,0.6972222222222222,1.0

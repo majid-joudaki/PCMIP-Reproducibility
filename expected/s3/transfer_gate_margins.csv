@@ -1,0 +1,17 @@
+gate,metric,comparator,threshold,worst_margin,historical_status
+S4-G01,frozen_case_count,eq,128.0,-0.0,PASS
+S4-G02,per_stratum_case_count,eq,16.0,-0.0,PASS
+S4-G03,c3_trigger_balanced_accuracy,ge,0.75,-0.046875,FAIL
+S4-G04,c3_trigger_sensitivity,ge,0.7,0.0031250000000000444,PASS
+S4-G05,c3_trigger_specificity,ge,0.8,-0.09687500000000004,FAIL
+S4-G06,c3_system_action_accuracy,ge,0.8,-0.10468750000000004,FAIL
+S4-G07,c3_correct_non_action,ge,0.8,-0.09687500000000004,FAIL
+S4-G08,c3_false_trigger_rate,le,0.2,-0.09687499999999999,FAIL
+S4-G09,prospective_utility_margin_ci95_low,gt,0.0,-0.21875,FAIL
+S4-G10,always_on_selectivity_gain_ci95_low,gt,0.0,0.2734375,PASS
+S4-G11,collision_free_causal_dependence_ci95_low,gt,0.0,0.578125,PASS
+S4-G12,restart_persistence_loss,le,0.05,0.05,PASS
+S4-G13,null_path_equivalence,ge,0.99,0.010000000000000009,PASS
+S4-G14,frozen_backbone_integrity_each,eq,1.0,-0.0,PASS
+S4-G15,cross_backbone_system_action_gap,le,0.02,0.02,PASS
+S4-G16,lifecycle_macro_accuracy,ge,0.75,0.15625,PASS

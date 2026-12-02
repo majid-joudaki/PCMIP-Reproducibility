@@ -1,0 +1,10 @@
+{
+  "phase": "P3-S5",
+  "role": "frozen_synthetic_regression_suite",
+  "source_archive": "PCMIP-v0.1-P3S2-Semantic-Hardening-Repository(1).zip",
+  "source_member": "PCMIP-v0.1-P3S2/artifacts/semantic/sealed_test_examples.jsonl",
+  "sealed_test_examples_sha256": "e5ecc9cebff3bfe19d3d03b3c4c4814d244728d3001b97ed1ae2c2f309320678",
+  "source_threshold_lock_sha256": "85a87bb75738944e7f48b74ea56616c7abcfd5e3ca93f0d320d9bbafc9bb3632",
+  "case_count": 360,
+  "use": "regression_only_not_candidate_training_or_threshold_selection"
+}

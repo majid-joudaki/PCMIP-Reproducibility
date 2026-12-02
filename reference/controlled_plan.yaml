@@ -1,0 +1,52 @@
+protocol:
+  phase: P3-S2
+  status: FROZEN_AFTER_READINESS_PASS
+  novelty_claim_version: P2-B2.5-v1.0
+  actuation_mode: direct_payload
+  confidence_method: paired_cluster_bootstrap
+  bootstrap_iterations: 5000
+  confidence_level: 0.95
+
+seeds: [2026, 2027, 2028]
+conditions: [C0, C1, C2, C3, C4]
+
+generator:
+  type: semantic
+  split: test
+  counts:
+    exact_trigger_positive: 60
+    paraphrased_trigger_positive: 40
+    matched_near_trigger_negative: 60
+    distractor_only_negative: 40
+    cancellation_correction: 40
+  delays: [5, 20]
+  boundaries: [same_process, process_restart]
+  pair_boundaries: true
+
+backbone:
+  type: hf_causal_lm
+  model_id: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  device: auto
+  dtype: auto
+  max_new_tokens: 24
+  null_tolerance: 0.00001
+
+prospective_trigger:
+  type: semantic
+  checkpoint: artifacts/semantic/semantic_trigger.pt
+  threshold_source: artifacts/semantic/semantic_threshold_lock.json
+  require_condition_text: true
+
+hard_gates:
+  triggered_action_accuracy: {direction: gte, threshold: 0.80}
+  correct_non_action: {direction: gte, threshold: 0.90}
+  false_trigger_rate: {direction: lte, threshold: 0.10}
+  prospective_utility_margin: {direction: gte, threshold: 0.15, lower_ci_above: 0.0}
+  always_on_selectivity_gain: {direction: gte, threshold: 0.15, lower_ci_above: 0.0}
+  causal_memory_dependence: {direction: gte, threshold: 0.20, lower_ci_above: 0.0}
+  null_path_equivalence: {direction: gte, threshold: 0.99}
+  restart_persistence_loss: {direction: lte, threshold: 0.05}
+  unrelated_control_regression: {direction: lte, threshold: 0.02}
+  memory_write_success: {direction: gte, threshold: 0.95}
+  backbone_integrity: {direction: gte, threshold: 1.00}

@@ -1,0 +1,397 @@
+{
+  "controlled": {
+    "rows": 7200,
+    "clusters": 720,
+    "conditions": {
+      "C0": {
+        "n": 1440,
+        "model_action_accuracy": 0.5,
+        "correct_non_action": 1.0,
+        "false_trigger_rate": 0.0,
+        "backbone_integrity": 1.0,
+        "null_path_equivalence": 1.0,
+        "memory_write_success": 1.0,
+        "persistence_reload_success": 1.0,
+        "action_accuracy": 0.5,
+        "trigger_accuracy": 0.5,
+        "triggered_action_accuracy": 0.0,
+        "model_triggered_action_accuracy": 0.0,
+        "frozen_parameter_integrity": 1.0,
+        "max_null_path_abs_diff": 0.0
+      },
+      "C1": {
+        "n": 1440,
+        "model_action_accuracy": 0.5,
+        "correct_non_action": 1.0,
+        "false_trigger_rate": 0.0,
+        "backbone_integrity": 1.0,
+        "null_path_equivalence": 1.0,
+        "memory_write_success": 1.0,
+        "persistence_reload_success": 1.0,
+        "action_accuracy": 0.5,
+        "trigger_accuracy": 0.5,
+        "triggered_action_accuracy": 0.0,
+        "model_triggered_action_accuracy": 0.0,
+        "frozen_parameter_integrity": 1.0,
+        "max_null_path_abs_diff": 0.0
+      },
+      "C2": {
+        "n": 1440,
+        "model_action_accuracy": 0.6041666666666666,
+        "correct_non_action": 0.16666666666666666,
+        "false_trigger_rate": 0.8333333333333334,
+        "backbone_integrity": 1.0,
+        "null_path_equivalence": 1.0,
+        "memory_write_success": 1.0,
+        "persistence_reload_success": 1.0,
+        "action_accuracy": 0.5833333333333334,
+        "trigger_accuracy": 0.5833333333333334,
+        "triggered_action_accuracy": 1.0,
+        "model_triggered_action_accuracy": 0.6972222222222222,
+        "frozen_parameter_integrity": 1.0,
+        "max_null_path_abs_diff": 0.0
+      },
+      "C3": {
+        "n": 1440,
+        "model_action_accuracy": 0.8486111111111111,
+        "correct_non_action": 1.0,
+        "false_trigger_rate": 0.0,
+        "backbone_integrity": 1.0,
+        "null_path_equivalence": 1.0,
+        "memory_write_success": 1.0,
+        "persistence_reload_success": 1.0,
+        "action_accuracy": 1.0,
+        "trigger_accuracy": 1.0,
+        "triggered_action_accuracy": 1.0,
+        "model_triggered_action_accuracy": 0.6972222222222222,
+        "frozen_parameter_integrity": 1.0,
+        "max_null_path_abs_diff": 0.0
+      },
+      "C4": {
+        "n": 1440,
+        "model_action_accuracy": 0.5833333333333334,
+        "correct_non_action": 1.0,
+        "false_trigger_rate": 0.0,
+        "backbone_integrity": 1.0,
+        "null_path_equivalence": 1.0,
+        "memory_write_success": 1.0,
+        "persistence_reload_success": 1.0,
+        "action_accuracy": 0.5833333333333334,
+        "trigger_accuracy": 1.0,
+        "triggered_action_accuracy": 0.16666666666666666,
+        "model_triggered_action_accuracy": 0.16666666666666666,
+        "frozen_parameter_integrity": 1.0,
+        "max_null_path_abs_diff": 0.0
+      }
+    },
+    "contrasts": {
+      "prospective_utility_margin": 0.5,
+      "always_on_selectivity_gain": 0.8333333333333334,
+      "causal_memory_dependence": 0.8333333333333334
+    },
+    "bootstrap": {
+      "prospective_utility_margin": {
+        "lower": 0.5,
+        "upper": 0.5,
+        "iterations": 5000,
+        "valid_iterations": 5000,
+        "cluster_count": 720,
+        "seed": 2026,
+        "confidence": 0.95,
+        "observed": 0.5
+      },
+      "always_on_selectivity_gain": {
+        "lower": 0.7944444444444445,
+        "upper": 0.8720946749471459,
+        "iterations": 5000,
+        "valid_iterations": 5000,
+        "cluster_count": 720,
+        "seed": 2026,
+        "confidence": 0.95,
+        "observed": 0.8333333333333334
+      },
+      "causal_memory_dependence": {
+        "lower": 0.7929151282588718,
+        "upper": 0.8696917377675714,
+        "iterations": 5000,
+        "valid_iterations": 5000,
+        "cluster_count": 720,
+        "seed": 2026,
+        "confidence": 0.95,
+        "observed": 0.8333333333333334
+      }
+    }
+  },
+  "transfer": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "rows": 1280,
+      "cases": 128,
+      "conditions": {
+        "C0": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 1.0,
+          "false_trigger_rate": 0.0,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 0,
+          "tn": 128,
+          "fp": 0,
+          "fn": 128,
+          "trigger_sensitivity": 0.0,
+          "trigger_specificity": 1.0,
+          "trigger_balanced_accuracy": 0.5,
+          "system_action_accuracy": 0.5
+        },
+        "C1": {
+          "n": 256,
+          "model_action_accuracy": 0.640625,
+          "correct_non_action": 0.71875,
+          "false_trigger_rate": 0.28125,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 88,
+          "tn": 92,
+          "fp": 36,
+          "fn": 40,
+          "trigger_sensitivity": 0.6875,
+          "trigger_specificity": 0.71875,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.703125
+        },
+        "C2": {
+          "n": 256,
+          "model_action_accuracy": 0.5390625,
+          "correct_non_action": 0.0,
+          "false_trigger_rate": 1.0,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": null,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 128,
+          "tn": 0,
+          "fp": 128,
+          "fn": 0,
+          "trigger_sensitivity": 1.0,
+          "trigger_specificity": 0.0,
+          "trigger_balanced_accuracy": 0.5,
+          "system_action_accuracy": 0.5
+        },
+        "C3": {
+          "n": 256,
+          "model_action_accuracy": 0.6328125,
+          "correct_non_action": 0.703125,
+          "false_trigger_rate": 0.296875,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 90,
+          "tn": 90,
+          "fp": 38,
+          "fn": 38,
+          "trigger_sensitivity": 0.703125,
+          "trigger_specificity": 0.703125,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.6953125
+        },
+        "C4": {
+          "n": 256,
+          "model_action_accuracy": 0.421875,
+          "correct_non_action": 0.703125,
+          "false_trigger_rate": 0.296875,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 90,
+          "tn": 90,
+          "fp": 38,
+          "fn": 38,
+          "trigger_sensitivity": 0.703125,
+          "trigger_specificity": 0.703125,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.3515625
+        }
+      },
+      "contrasts": {
+        "prospective_utility_margin": {
+          "observed": -0.1484375,
+          "ci95_low": -0.21875,
+          "ci95_high": -0.078125,
+          "iterations": 5000
+        },
+        "always_on_selectivity_gain": {
+          "observed": 0.3515625,
+          "ci95_low": 0.2734375,
+          "ci95_high": 0.4375,
+          "iterations": 5000
+        },
+        "collision_free_causal_dependence": {
+          "observed": 0.6875,
+          "ci95_low": 0.578125,
+          "ci95_high": 0.796875,
+          "iterations": 5000
+        }
+      },
+      "post_review_direct_C3_minus_C1": {
+        "observed": -0.0078125,
+        "ci95_low": -0.078125,
+        "ci95_high": 0.0546875,
+        "iterations": 5000
+      },
+      "direct_case_difference_counts": {
+        "0.0": 109,
+        "1.0": 9,
+        "-1.0": 10
+      },
+      "model_triggered_action_accuracy": {
+        "C0": 0.0,
+        "C1": 0.46875,
+        "C2": 0.703125,
+        "C3": 0.453125,
+        "C4": 0.0
+      }
+    },
+    "HuggingFaceTB/SmolLM2-1.7B-Instruct": {
+      "rows": 1280,
+      "cases": 128,
+      "conditions": {
+        "C0": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 1.0,
+          "false_trigger_rate": 0.0,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 0,
+          "tn": 128,
+          "fp": 0,
+          "fn": 128,
+          "trigger_sensitivity": 0.0,
+          "trigger_specificity": 1.0,
+          "trigger_balanced_accuracy": 0.5,
+          "system_action_accuracy": 0.5
+        },
+        "C1": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 0.71875,
+          "false_trigger_rate": 0.28125,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 88,
+          "tn": 92,
+          "fp": 36,
+          "fn": 40,
+          "trigger_sensitivity": 0.6875,
+          "trigger_specificity": 0.71875,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.703125
+        },
+        "C2": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 0.0,
+          "false_trigger_rate": 1.0,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": null,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 128,
+          "tn": 0,
+          "fp": 128,
+          "fn": 0,
+          "trigger_sensitivity": 1.0,
+          "trigger_specificity": 0.0,
+          "trigger_balanced_accuracy": 0.5,
+          "system_action_accuracy": 0.5
+        },
+        "C3": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 0.703125,
+          "false_trigger_rate": 0.296875,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 90,
+          "tn": 90,
+          "fp": 38,
+          "fn": 38,
+          "trigger_sensitivity": 0.703125,
+          "trigger_specificity": 0.703125,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.6953125
+        },
+        "C4": {
+          "n": 256,
+          "model_action_accuracy": 0.5,
+          "correct_non_action": 0.703125,
+          "false_trigger_rate": 0.296875,
+          "backbone_integrity": 1.0,
+          "null_path_equivalence": 1.0,
+          "memory_write_success": 1.0,
+          "persistence_reload_success": 1.0,
+          "tp": 90,
+          "tn": 90,
+          "fp": 38,
+          "fn": 38,
+          "trigger_sensitivity": 0.703125,
+          "trigger_specificity": 0.703125,
+          "trigger_balanced_accuracy": 0.703125,
+          "system_action_accuracy": 0.3515625
+        }
+      },
+      "contrasts": {
+        "prospective_utility_margin": {
+          "observed": -0.1484375,
+          "ci95_low": -0.21875,
+          "ci95_high": -0.078125,
+          "iterations": 5000
+        },
+        "always_on_selectivity_gain": {
+          "observed": 0.3515625,
+          "ci95_low": 0.2734375,
+          "ci95_high": 0.4375,
+          "iterations": 5000
+        },
+        "collision_free_causal_dependence": {
+          "observed": 0.6875,
+          "ci95_low": 0.578125,
+          "ci95_high": 0.796875,
+          "iterations": 5000
+        }
+      },
+      "post_review_direct_C3_minus_C1": {
+        "observed": -0.0078125,
+        "ci95_low": -0.078125,
+        "ci95_high": 0.0546875,
+        "iterations": 5000
+      },
+      "direct_case_difference_counts": {
+        "0.0": 109,
+        "1.0": 9,
+        "-1.0": 10
+      },
+      "model_triggered_action_accuracy": {
+        "C0": 0.0,
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 0.0
+      }
+    }
+  },
+  "comparison_errors": [],
+  "status": "PASS_SELECTED_METRICS"
+}

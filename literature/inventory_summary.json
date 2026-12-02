@@ -1,0 +1,11 @@
+{
+  "studies": 46,
+  "eligibility": {
+    "CORE": 37,
+    "SUPPORTING": 9
+  },
+  "strict_matches": 0,
+  "broad_matches": 4,
+  "authors_missing": 41,
+  "year_missing": 1
+}
