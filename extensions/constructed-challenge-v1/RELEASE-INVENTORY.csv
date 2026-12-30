@@ -1,0 +1,23 @@
+path,bytes,sha256,license_scope
+LICENSE-SCOPE.md,681,5dbc7bc38cbdff57a599242d7c561d100d8951f16572ab7b423e2a5240f02704,CC BY 4.0; project-owned content only
+README.md,3332,b253860cc1f9a3e85f36545806dbc56dfd01c77a52ee123479fe3df5adf3e3f5,CC BY 4.0; project-owned content only
+adjudication_decisions.jsonl,48553,d67641e5c262c92b6edd331ba90df0800474a6a5a319e149928ff9d46a0ed630,CC BY 4.0; project-owned content only
+constructed_challenge_cases.jsonl,152606,baac75629e506a2c986c61fd1de81122bb956983ffa23db3211c013c3568bf4a,CC BY 4.0; project-owned content only
+development_fold_configurations.jsonl,373558,f4dd905bea517da138bb0912b234ea51298958bd0924e65bf7cb08384280ee72,CC BY 4.0; project-owned content only
+development_predictions_T0-T12.jsonl,650733,570aa6dd089d15f9af633da79f97d86913ec8c2ce7130c2a8e3cab3baafff93a,CC BY 4.0; project-owned content only
+gate-audit/CASE-CONSTRUCT-FLAGS.csv,1003,909b3fe2777889e686958d6002b83543992a49668a2cca95abcba57cd1967904,CC BY 4.0; project-owned content only
+gate-audit/ELIGIBILITY-GATE-AUDIT.csv,16010,c1a5be3a54d30ab93db2f2c8d588532361f0584fc76916c39f95815d3bfda2c9,CC BY 4.0; project-owned content only
+gate-audit/T0-T12-CONFIGURATIONS.csv,2897,351c06256f891290b06666d12bd6840f9c7ddd452a796adaa9758dba159c926f,CC BY 4.0; project-owned content only
+historical_written_instructions/23-blind-authoring-protocol.md,1602,e8cfceb79b7b99d615b3bb9051fb8f283a43115698e526cb31d0d6c8f72f2b4c,CC BY 4.0; project-owned content only
+historical_written_instructions/24-blind-review-and-adjudication.md,731,f2ed3c76625bf2b4608848077811fdfd6e13cd4e5f0f8f23d348d7b39ece4989,CC BY 4.0; project-owned content only
+historical_written_instructions/SUPPLEMENTAL-BLIND-AUTHOR-INSTRUCTIONS.md,1380,fdd103218cf9d58c2fe4463c555a62b8f4c8dae963573b60e9478d5527c49092,CC BY 4.0; project-owned content only
+historical_written_instructions/SUPPLEMENTAL-BLIND-REVIEW-INSTRUCTIONS.md,755,6dc933de834b732ccc68e1e9c4f4266830cd7d42cd448157715fa7c3a5cf73be,CC BY 4.0; project-owned content only
+literature/SEARCH-SCREENING-AND-CODING-PROTOCOL.md,5742,5480101fe82be6eaa9a7fd4e1407cfa0c0a7740d6c062b55594158b66d24decc,CC BY 4.0; project-owned content only
+literature/exact_search_log.csv,5684,237fa1f63e08d5619c1c08a7d42ac9910cdc9f98db7225b6572a8c830a29dd58,CC BY 4.0; project-owned content only
+literature/inventory_summary.json,284,c98e4cf193a1e795b1d884fb3157d8dbac8442b8bf3ad7b4f0778ab72d87b6b6,CC BY 4.0; project-owned content only
+literature/operation_matrix_46.csv,26217,8e7a083aa40734fd662410cf7796138bfaaec7d388b0bbbb26e7ffd88bf19748,CC BY 4.0; project-owned content only
+literature/study_inventory_46.csv,14000,5c5ad2264e1f2a3acb96d55a39967d28ef348d5615e63ebc0fe1204c893701aa,CC BY 4.0; project-owned content only
+original_transfer_predictions.jsonl,1529856,2a18ddbe19451c0f12e55f44658cbc954c9b9703e50c345743d81f610e7ac731,CC BY 4.0; project-owned content only
+recorded_assessments.jsonl,77106,155ac69006f0de2f3409259cacff9a1bc64663ce91de260c9cacb1ff4917dca5,CC BY 4.0; project-owned content only
+synthetic_preservation_test_predictions_T4-T12.jsonl,781492,711784ce891f23a8fb26b05693eeaee3fe6f3bb5785d10deed3201b93dd88b85,CC BY 4.0; project-owned content only
+verify_saved_records.py,7278,d00ae6794c685ccc01c085160f8ee496e7dd6971dc3228727557d2dc08370aab,Apache-2.0

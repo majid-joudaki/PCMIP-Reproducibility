@@ -1,0 +1,17 @@
+{
+  "studies": 46,
+  "eligibility": {
+    "CORE": 37,
+    "SUPPORTING": 9
+  },
+  "strict": {
+    "NO": 46
+  },
+  "broad": {
+    "NO": 42,
+    "YES": 4
+  },
+  "missing_authors": 41,
+  "missing_year": 1,
+  "note": "Counts of frozen metadata, not validation of study-level judgments."
+}

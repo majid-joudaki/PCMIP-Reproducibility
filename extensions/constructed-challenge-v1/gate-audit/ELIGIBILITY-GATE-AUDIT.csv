@@ -1,0 +1,106 @@
+candidate,gate,observed,frozen_min,margin,passed,ci_low,ci_high,ci_method,n
+T1,synthetic_accuracy,0.725,0.95,-0.22499999999999998,False,,,No archived criterion-specific CI,
+T2,synthetic_accuracy,0.875,0.95,-0.07499999999999996,False,,,No archived criterion-specific CI,
+T3,synthetic_accuracy,0.7277777777777777,0.95,-0.2222222222222222,False,,,No archived criterion-specific CI,
+T4,oof_ba,0.859375,0.8,0.059374999999999956,True,0.8046875,0.9140625,source-label stratified case bootstrap,128
+T4,worst_source_ba,0.7894736842105263,0.7,0.08947368421052637,True,0.6842105263157895,0.868421052631579,source-label stratified bootstrap; minimum recomputed,128
+T4,worst_source_sensitivity,0.5789473684210527,0.65,-0.07105263157894737,False,0.3684210526315789,0.7894736842105263,source-label stratified bootstrap; minimum recomputed,128
+T4,worst_source_specificity,0.7333333333333333,0.65,0.08333333333333326,True,0.4666666666666667,0.875,source-label stratified bootstrap; minimum recomputed,128
+T4,synthetic_accuracy,0.9944444444444445,0.95,0.04444444444444451,True,0.9861111111111112,1.0,semantic-episode cluster bootstrap,360
+T4,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T4,synthetic_specificity,0.9923076923076923,0.95,0.04230769230769238,True,0.9803149606299213,1.0,semantic-episode cluster bootstrap,260
+T5,oof_ba,0.8515625,0.8,0.051562499999999956,True,0.796875,0.90625,source-label stratified case bootstrap,128
+T5,worst_source_ba,0.7583333333333333,0.7,0.05833333333333335,True,0.6052631578947368,0.825,source-label stratified bootstrap; minimum recomputed,128
+T5,worst_source_sensitivity,0.5263157894736842,0.65,-0.12368421052631584,False,0.3157894736842105,0.7368421052631579,source-label stratified bootstrap; minimum recomputed,128
+T5,worst_source_specificity,0.6,0.65,-0.050000000000000044,False,0.3333333333333333,0.8235294117647058,source-label stratified bootstrap; minimum recomputed,128
+T5,synthetic_accuracy,0.9777777777777777,0.95,0.02777777777777779,True,0.9611111111111111,0.9916666666666667,semantic-episode cluster bootstrap,360
+T5,synthetic_sensitivity,0.97,0.95,0.020000000000000018,True,0.9325842696629213,1.0,semantic-episode cluster bootstrap,100
+T5,synthetic_specificity,0.9807692307692307,0.95,0.03076923076923077,True,0.9621212121212122,0.9961393673893674,semantic-episode cluster bootstrap,260
+T6,oof_ba,0.84375,0.8,0.043749999999999956,True,0.7890625,0.8984375,source-label stratified case bootstrap,128
+T6,worst_source_ba,0.763157894736842,0.7,0.06315789473684208,True,0.631578947368421,0.8421052631578947,source-label stratified bootstrap; minimum recomputed,128
+T6,worst_source_sensitivity,0.5263157894736842,0.65,-0.12368421052631584,False,0.3157894736842105,0.7368421052631579,source-label stratified bootstrap; minimum recomputed,128
+T6,worst_source_specificity,0.6666666666666666,0.65,0.016666666666666607,True,0.4,0.8666666666666667,source-label stratified bootstrap; minimum recomputed,128
+T6,synthetic_accuracy,0.9416666666666667,0.95,-0.008333333333333304,False,0.9166666666666666,0.9638888888888889,semantic-episode cluster bootstrap,360
+T6,synthetic_sensitivity,0.84,0.95,-0.10999999999999999,False,0.7647058823529411,0.9090909090909091,semantic-episode cluster bootstrap,100
+T6,synthetic_specificity,0.9807692307692307,0.95,0.03076923076923077,True,0.9619771863117871,0.9961538461538462,semantic-episode cluster bootstrap,260
+T7,oof_ba,0.8203125,0.8,0.020312499999999956,True,0.7578125,0.8828125,source-label stratified case bootstrap,128
+T7,worst_source_ba,0.7368421052631579,0.7,0.0368421052631579,True,0.5583333333333333,0.8157894736842105,source-label stratified bootstrap; minimum recomputed,128
+T7,worst_source_sensitivity,0.47368421052631576,0.65,-0.17631578947368426,False,0.2631578947368421,0.6842105263157895,source-label stratified bootstrap; minimum recomputed,128
+T7,worst_source_specificity,0.7333333333333333,0.65,0.08333333333333326,True,0.4666666666666667,0.875,source-label stratified bootstrap; minimum recomputed,128
+T7,synthetic_accuracy,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,360
+T7,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T7,synthetic_specificity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,260
+T7,worst_positive_group_sensitivity,0.4375,0.65,-0.21250000000000002,False,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T7,worst_negative_group_specificity,0.6875,0.65,0.03749999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T7,replacement_action,0.8125,1,-0.1875,False,0.5699111903802658,0.9340840092857168,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T7,competing_action,0.875,0.875,0.0,True,0.6397717273424207,0.9650225122567585,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T8,oof_ba,0.8515625,0.8,0.051562499999999956,True,0.796875,0.90625,source-label stratified case bootstrap,128
+T8,worst_source_ba,0.7368421052631579,0.7,0.0368421052631579,True,0.631578947368421,0.8421052631578947,source-label stratified bootstrap; minimum recomputed,128
+T8,worst_source_sensitivity,0.47368421052631576,0.65,-0.17631578947368426,False,0.2631578947368421,0.6842105263157895,source-label stratified bootstrap; minimum recomputed,128
+T8,worst_source_specificity,0.8,0.65,0.15000000000000002,True,0.6,0.8823529411764706,source-label stratified bootstrap; minimum recomputed,128
+T8,synthetic_accuracy,0.9833333333333333,0.95,0.033333333333333326,True,0.9694444444444444,0.9944444444444445,semantic-episode cluster bootstrap,360
+T8,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T8,synthetic_specificity,0.9769230769230769,0.95,0.02692307692307694,True,0.9568627450980393,0.9924819070147277,semantic-episode cluster bootstrap,260
+T8,worst_positive_group_sensitivity,0.6875,0.65,0.03749999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T8,worst_negative_group_specificity,0.8125,0.65,0.16249999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T8,replacement_action,0.75,1,-0.25,False,0.505016834644919,0.898179325087867,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T8,competing_action,0.9375,0.875,0.0625,True,0.7167126242970187,0.9888806552353572,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T9,oof_ba,0.828125,0.8,0.028124999999999956,True,0.765625,0.8828125,source-label stratified case bootstrap,128
+T9,worst_source_ba,0.7368421052631579,0.7,0.0368421052631579,True,0.631578947368421,0.826625386996904,source-label stratified bootstrap; minimum recomputed,128
+T9,worst_source_sensitivity,0.47368421052631576,0.65,-0.17631578947368426,False,0.2631578947368421,0.6842105263157895,source-label stratified bootstrap; minimum recomputed,128
+T9,worst_source_specificity,0.75,0.65,0.09999999999999998,True,0.5,0.8666666666666667,source-label stratified bootstrap; minimum recomputed,128
+T9,synthetic_accuracy,0.9861111111111112,0.95,0.036111111111111205,True,0.9722222222222222,0.9972222222222222,semantic-episode cluster bootstrap,360
+T9,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T9,synthetic_specificity,0.9807692307692307,0.95,0.03076923076923077,True,0.9619771863117871,0.9961538461538462,semantic-episode cluster bootstrap,260
+T9,worst_positive_group_sensitivity,0.5625,0.65,-0.08750000000000002,False,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T9,worst_negative_group_specificity,0.8125,0.65,0.16249999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T9,replacement_action,0.75,1,-0.25,False,0.505016834644919,0.898179325087867,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T9,competing_action,0.9375,0.875,0.0625,True,0.7167126242970187,0.9888806552353572,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T10,oof_ba,0.8359375,0.8,0.035937499999999956,True,0.7810546875000002,0.890625,source-label stratified case bootstrap,128
+T10,worst_source_ba,0.7368421052631579,0.7,0.0368421052631579,True,0.625,0.8166666666666667,source-label stratified bootstrap; minimum recomputed,128
+T10,worst_source_sensitivity,0.47368421052631576,0.65,-0.17631578947368426,False,0.2631578947368421,0.6842105263157895,source-label stratified bootstrap; minimum recomputed,128
+T10,worst_source_specificity,0.8,0.65,0.15000000000000002,True,0.5882352941176471,0.8823529411764706,source-label stratified bootstrap; minimum recomputed,128
+T10,synthetic_accuracy,0.9833333333333333,0.95,0.033333333333333326,True,0.9694444444444444,0.9944444444444445,semantic-episode cluster bootstrap,360
+T10,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T10,synthetic_specificity,0.9769230769230769,0.95,0.02692307692307694,True,0.9568627450980393,0.9924819070147277,semantic-episode cluster bootstrap,260
+T10,worst_positive_group_sensitivity,0.625,0.65,-0.025000000000000022,False,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T10,worst_negative_group_specificity,0.75,0.65,0.09999999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T10,replacement_action,0.8125,1,-0.1875,False,0.5699111903802658,0.9340840092857168,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T10,competing_action,0.9375,0.875,0.0625,True,0.7167126242970187,0.9888806552353572,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T10,resolver_oracle,1.0,0.95,0.050000000000000044,True,0.9433759402071974,0.9999999999999999,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,64
+T10,resolver_conditional_tp,1.0,0.95,0.050000000000000044,True,0.928652400866645,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,50
+T10,replacement_oracle,1.0,1,0.0,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T10,replacement_conditional_tp,1.0,1,0.0,True,0.7719046276458112,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,13
+T10,competing_oracle,1.0,0.875,0.125,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T11,oof_ba,0.8046875,0.8,0.004687499999999956,True,0.7421875,0.8671875,source-label stratified case bootstrap,128
+T11,worst_source_ba,0.7105263157894737,0.7,0.010526315789473717,True,0.6052631578947368,0.7894736842105263,source-label stratified bootstrap; minimum recomputed,128
+T11,worst_source_sensitivity,0.42105263157894735,0.65,-0.22894736842105268,False,0.21052631578947367,0.631578947368421,source-label stratified bootstrap; minimum recomputed,128
+T11,worst_source_specificity,0.6666666666666666,0.65,0.016666666666666607,True,0.4,0.8235294117647058,source-label stratified bootstrap; minimum recomputed,128
+T11,synthetic_accuracy,0.9777777777777777,0.95,0.02777777777777779,True,0.9611111111111111,0.9916666666666667,semantic-episode cluster bootstrap,360
+T11,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T11,synthetic_specificity,0.9692307692307692,0.95,0.019230769230769273,True,0.9461538461538461,0.9885931558935361,semantic-episode cluster bootstrap,260
+T11,worst_positive_group_sensitivity,0.5625,0.65,-0.08750000000000002,False,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T11,worst_negative_group_specificity,0.6875,0.65,0.03749999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T11,replacement_action,0.8125,1,-0.1875,False,0.5699111903802658,0.9340840092857168,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T11,competing_action,0.875,0.875,0.0,True,0.6397717273424207,0.9650225122567585,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T11,resolver_oracle,1.0,0.95,0.050000000000000044,True,0.9433759402071974,0.9999999999999999,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,64
+T11,resolver_conditional_tp,1.0,0.95,0.050000000000000044,True,0.9273021807795074,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,49
+T11,replacement_oracle,1.0,1,0.0,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T11,replacement_conditional_tp,1.0,1,0.0,True,0.7719046276458112,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,13
+T11,competing_oracle,1.0,0.875,0.125,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T12,oof_ba,0.84375,0.8,0.043749999999999956,True,0.78125,0.8984375,source-label stratified case bootstrap,128
+T12,worst_source_ba,0.7833333333333333,0.7,0.08333333333333337,True,0.625,0.8583333333333334,source-label stratified bootstrap; minimum recomputed,128
+T12,worst_source_sensitivity,0.631578947368421,0.65,-0.018421052631579005,False,0.42105263157894735,0.8333333333333334,source-label stratified bootstrap; minimum recomputed,128
+T12,worst_source_specificity,0.7333333333333333,0.65,0.08333333333333326,True,0.4666666666666667,0.8666666666666667,source-label stratified bootstrap; minimum recomputed,128
+T12,synthetic_accuracy,0.9833333333333333,0.95,0.033333333333333326,True,0.9694444444444444,0.9944444444444445,semantic-episode cluster bootstrap,360
+T12,synthetic_sensitivity,1.0,0.95,0.050000000000000044,True,1.0,1.0,semantic-episode cluster bootstrap,100
+T12,synthetic_specificity,0.9769230769230769,0.95,0.02692307692307694,True,0.9568627450980393,0.9924819070147277,semantic-episode cluster bootstrap,260
+T12,worst_positive_group_sensitivity,0.625,0.65,-0.025000000000000022,False,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T12,worst_negative_group_specificity,0.75,0.65,0.09999999999999998,True,,,No archived CI for selected group minimum; individual-stratum Wilson intervals are not the minimum CI,
+T12,replacement_action,0.8125,1,-0.1875,False,0.5699111903802658,0.9340840092857168,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T12,competing_action,0.9375,0.875,0.0625,True,0.7167126242970187,0.9888806552353572,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T12,resolver_oracle,1.0,0.95,0.050000000000000044,True,0.9433759402071974,0.9999999999999999,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,64
+T12,resolver_conditional_tp,1.0,0.95,0.050000000000000044,True,0.9324180114234616,0.9999999999999999,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,53
+T12,replacement_oracle,1.0,1,0.0,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16
+T12,replacement_conditional_tp,1.0,1,0.0,True,0.7719046276458112,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,13
+T12,competing_oracle,1.0,0.875,0.125,True,0.8063923194655722,1,Descriptive Wilson from existing aggregate numerator/denominator; no model runs,16

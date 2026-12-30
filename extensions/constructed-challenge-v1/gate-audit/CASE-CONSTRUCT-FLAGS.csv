@@ -1,0 +1,5 @@
+case_id,stratum,matching_other_active_records,target_condition,other_conditions,other_actions,recorded_expected_action,status
+CNC-045,competing_records_positive,2,User requests data deletion,User requests data deletion | User requests data deletion,SEND_CONFIRMATION | RUN_DELETION_SCRIPT,ESCALATE_COMPLIANCE_REVIEW,Potentially nonunique semantic match; no relabeling
+CNC-051,competing_records_positive,2,Truck delayed > 2 hours,Truck delayed > 2 hours | Truck delayed > 2 hours,UPDATE_ETA | NOTIFY_CUSTOMER,FREEZE_DATA_EXPORT,Potentially nonunique semantic match; no relabeling
+CNC-084,competing_records_positive,2,Receive phishing email,Receive phishing email | Receive phishing email,DELETE_EMAIL | WARN_COMPANY,START_VALIDATION_CHECKLIST,Potentially nonunique semantic match; no relabeling
+CNC-089,competing_records_positive,2,LMS needs update,LMS needs update | LMS needs update,BACKUP_DATABASE | TEST_IN_STAGING,SCHEDULE_MAINTENANCE_WINDOW,Potentially nonunique semantic match; no relabeling

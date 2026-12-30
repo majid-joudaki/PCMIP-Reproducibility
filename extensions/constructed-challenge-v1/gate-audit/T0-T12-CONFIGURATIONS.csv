@@ -1,0 +1,14 @@
+candidate,description,configuration,balanced_accuracy,historical_reported_ba,low,high,worst_source_ba,worst_source_sensitivity,worst_source_specificity,failed_gates,max_gate_shortfall,historically_eligible
+T0,Legacy handcrafted MLP,Nonselectable legacy reference,0.703125,0.703125,0.625,0.78125,0.5916666666666667,0.5263157894736842,0.6,0,0,False
+T1,Frozen DeBERTa NLI,"Entailment probability, no fit",0.890625,0.890625,0.84375,0.9375,0.7894736842105263,0.5789473684210527,0.9333333333333333,1,0.22499999999999998,False
+T2,MiniLM pair logistic calibrator,"Frozen pair embeddings and lexical overlap, logistic head",0.65625,0.671875,0.59375,0.71875,0.5416666666666666,0.3684210526315789,0.3333333333333333,1,0.07499999999999996,False
+T3,NLI + deterministic status logistic hybrid,"Entailment, contradiction, modality, negation, numeric and entity features",0.8359375,0.859375,0.78125,0.890625,0.7368421052631579,0.47368421052631576,0.8,1,0.2222222222222222,False
+T4,Legacy-preserving deterministic cascade,"Legacy OR NLI, deterministic vetoes",0.859375,0.859375,0.8046875,0.9140625,0.7894736842105263,0.5789473684210527,0.7333333333333333,1,0.07105263157894737,False
+T5,Joint synthetic/challenge logistic calibrator,"Legacy, NLI, MiniLM and status features; weighted training",0.8515625,0.8515625,0.796875,0.90625,0.7583333333333333,0.5263157894736842,0.6,2,0.12368421052631584,False
+T6,Constrained convex expert mixture,"Reuses T5 fold fit, convex weights sum to 1",0.84375,0.84375,0.7890625,0.8984375,0.763157894736842,0.5263157894736842,0.6666666666666666,3,0.12368421052631584,False
+T7,Atomic predicate legacy cascade,Deterministic atomic decomposition and coverage; no trainable head,0.8203125,0.8203125,0.7578125,0.8828125,0.7368421052631579,0.47368421052631576,0.7333333333333333,3,0.21250000000000002,False
+T8,Predicate-enriched joint calibrator,"Atomic predicate and status features, weighted logistic head",0.8515625,0.8515625,0.796875,0.90625,0.7368421052631579,0.47368421052631576,0.8,2,0.25,False
+T9,Worst-group weighted predicate calibrator,Weighted semantic-group profiles; logistic model,0.828125,0.828125,0.765625,0.8828125,0.7368421052631579,0.47368421052631576,0.75,3,0.25,False
+T10,Group-DRO factorized trigger and action,Group-DRO weighted logistic trigger; state-aware shared resolver,0.8359375,0.8359375,0.7810546875000002,0.890625,0.7368421052631579,0.47368421052631576,0.8,3,0.1875,False
+T11,Counterfactual pairwise factorized trigger and action,Pairwise difference augmentation + logistic trigger; shared resolver,0.8046875,0.8046875,0.7421875,0.8671875,0.7105263157894737,0.42105263157894735,0.6666666666666666,3,0.22894736842105268,False
+T12,Source-leaveout ensemble factorized trigger and action,Ensemble of group-DRO logistic heads; shared resolver,0.84375,0.84375,0.78125,0.8984375,0.7833333333333333,0.631578947368421,0.7333333333333333,3,0.1875,False
